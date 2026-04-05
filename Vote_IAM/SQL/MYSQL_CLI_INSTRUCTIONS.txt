@@ -1,0 +1,111 @@
+COMMENT UTILISER LE MYSQL 8.0 COMMAND LINE CLIENT
+================================================
+
+🎯 MÉTHODE 1: Exécuter le fichier SQL directement
+==================================================
+
+Ouvrez "Command Prompt" (cmd) et naviguez vers le dossier:
+cd C:\xampp\htdocs\Vote_IAM\SQL
+
+Puis exécutez:
+mysql -u root -p < mysql8_setup.sql
+
+(Appuyez sur Entrée si pas de mot de passe)
+
+
+🎯 MÉTHODE 2: Exécuter ligne par ligne dans MySQL CLI
+======================================================
+
+1. Ouvrez "MySQL 8.0 Command Line Client"
+2. Entrez votre mot de passe (vide par défaut)
+3. Tapez ou copiez-collez le code SQL ci-dessous:
+
+
+-- ================================================================
+-- VOTEIAM - Base de Données MySQL 8.0
+-- ================================================================
+
+DROP DATABASE IF EXISTS vote_iam;
+CREATE DATABASE IF NOT EXISTS vote_iam
+CHARACTER SET utf8mb4 
+COLLATE utf8mb4_unicode_ci;
+
+USE vote_iam;
+
+CREATE TABLE etudiants (
+    id_etudiant INT AUTO_INCREMENT PRIMARY KEY COMMENT 'ID unique de l\'étudiant',
+    prenom VARCHAR(255) NOT NULL COMMENT 'Prénom',
+    nom VARCHAR(255) NOT NULL COMMENT 'Nom de famille',
+    email VARCHAR(255) NOT NULL UNIQUE COMMENT 'Email unique',
+    password VARCHAR(255) NOT NULL COMMENT 'Mot de passe hashé',
+    statut_vote TINYINT(1) DEFAULT 0 COMMENT '0=Non voté, 1=A voté',
+    date_inscription TIMESTAMP DEFAULT CURRENT_TIMESTAMP COMMENT 'Date automatique',
+    
+    INDEX idx_email (email),
+    INDEX idx_statut_vote (statut_vote),
+    INDEX idx_nom (nom)
+) 
+ENGINE=InnoDB 
+DEFAULT CHARSET=utf8mb4 
+COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE candidats (
+    id_candidat INT AUTO_INCREMENT PRIMARY KEY COMMENT 'ID candidat',
+    prenom VARCHAR(255) NOT NULL COMMENT 'Prénom',
+    nom VARCHAR(255) NOT NULL COMMENT 'Nom',
+    programme VARCHAR(255) NOT NULL COMMENT 'Programme',
+    photo VARCHAR(255) DEFAULT 'default.jpg' COMMENT 'Photo',
+    date_creation TIMESTAMP DEFAULT CURRENT_TIMESTAMP COMMENT 'Date création',
+    
+    INDEX idx_nom (nom),
+    INDEX idx_date_creation (date_creation)
+) 
+ENGINE=InnoDB 
+DEFAULT CHARSET=utf8mb4 
+COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE votes (
+    id_vote INT AUTO_INCREMENT PRIMARY KEY COMMENT 'ID vote',
+    id_etudiant INT NOT NULL COMMENT 'ID étudiant',
+    id_candidat INT NOT NULL COMMENT 'ID candidat',
+    date_vote TIMESTAMP DEFAULT CURRENT_TIMESTAMP COMMENT 'Date vote',
+    
+    CONSTRAINT fk_votes_etudiant 
+        FOREIGN KEY (id_etudiant) REFERENCES etudiants(id_etudiant) 
+        ON DELETE CASCADE 
+        ON UPDATE CASCADE,
+    
+    CONSTRAINT fk_votes_candidat 
+        FOREIGN KEY (id_candidat) REFERENCES candidats(id_candidat) 
+        ON DELETE CASCADE 
+        ON UPDATE CASCADE,
+    
+    UNIQUE KEY uk_etudiant_vote (id_etudiant),
+    
+    INDEX idx_candidat (id_candidat),
+    INDEX idx_date_vote (date_vote)
+) 
+ENGINE=InnoDB 
+DEFAULT CHARSET=utf8mb4 
+COLLATE=utf8mb4_unicode_ci;
+
+INSERT INTO candidats (prenom, nom, programme, photo) VALUES
+('Alice', 'Martin', 'Développement durable et innovation technologique', 'default.jpg'),
+('Bob', 'Dupont', 'Excellence académique et insertion professionnelle', 'default.jpg'),
+('Carole', 'Bernard', 'Engagement étudiant et amélioration de la vie sociale', 'default.jpg'),
+('David', 'Leclerc', 'Internationalisation et partenariats académiques', 'default.jpg');
+
+SHOW TABLES;
+SELECT COUNT(*) AS nombre_candidats FROM candidats;
+
+
+✅ VÉRIFICATION
+===============
+
+Après exécution, vous devriez voir:
+- 3 tables: etudiants, candidats, votes
+- 4 candidats insérés
+- Pas d'erreurs
+
+Puis accédez à:
+http://localhost/Vote_IAM/test.php

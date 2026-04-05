@@ -1,0 +1,1875 @@
+/* Style général pour le site */
+:root {
+    --primary-color: #2563eb;
+    --primary-hover: #1d4ed8;
+    --secondary-color: #10b981;
+    --danger-color: #ef4444;
+    --success-color: #22c55e;
+    --warning-color: #f59e0b;
+    --text-light: #6b7280;
+    --bg-light: #f3f4f6;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background-color: #f9fafb;
+    color: #1f2937;
+    line-height: 1.6;
+}
+
+
+
+/* Style général pour le corps de la page */
+body {  
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 0;
+}   
+
+/* Style pour le conteneur principal */
+.container {
+    max-width: 400px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}   
+/* Style pour les titres */
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+/* Style pour les champs de formulaire */
+input[type="text"], 
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}   
+/* Style pour les boutons */
+button {    
+    width: 100%;
+    padding: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}   
+button:hover {
+    background-color: #45a049;
+}
+/* Style pour les liens */
+a {
+    color: #4CAF50;
+    text-decoration: none;
+}   
+a:hover {
+    text-decoration: underline;
+}
+/* Style pour les messages d'erreur */
+.error {
+    color: red;
+    margin-bottom: 15px;
+    text-align: center;
+}   
+/* Style pour les messages de succès */
+.success {
+    color: green;
+    margin-bottom: 15px;
+    text-align: center;
+}
+/* Style pour les listes de candidats */
+.candidate-list {
+    list-style-type: none;
+    padding: 0;
+}
+.candidate-list li {
+    background-color: #fff;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.candidate-list li:hover {
+    background-color: #f9f9f9;
+}   
+/* Style pour les boutons de vote */
+.vote-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}   
+.vote-button:hover {
+    background-color: #45a049;
+}
+/* Style pour les tableaux de résultats */
+.results-table {
+    width: 100%;
+    border-collapse: collapse;
+}   
+.results-table th, .results-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}   
+.results-table th {
+    background-color: #f2f2f2;
+    color: #333;
+}
+.results-table tr:hover {
+    background-color: #f9f9f9;
+}   
+/* Style pour les messages de confirmation */
+.confirmation {
+    background-color: #dff0d8;
+    color: #3c763d;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Style pour les messages d'erreur */
+.error-message {
+    background-color: #f2dede;
+    color: #a94442;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Style pour les formulaires de vote */
+.vote-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.vote-form label {
+    margin-bottom: 10px;
+    font-size: 18px;
+    color: #333;
+}   
+.vote-form select {
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.vote-form button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.vote-form button:hover {
+    background-color: #45a049;
+}
+/* Style pour les pages d'administration */
+.admin-page {   
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}   
+.admin-page h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}   
+.admin-page table {
+    width: 100%;
+    border-collapse: collapse;
+}       
+.admin-page th, .admin-page td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}   
+.admin-page th {
+    background-color: #f2f2f2;
+    color: #333;
+}   
+.admin-page tr:hover {
+    background-color: #f9f9f9;
+}
+/* Style pour les messages de confirmation d'administration */
+.admin-confirmation {
+    background-color: #dff0d8;
+    color: #3c763d;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}   
+/* Style pour les messages d'erreur d'administration */
+.admin-error {
+    background-color: #f2dede;
+    color: #a94442;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}   
+/* Style pour les pages de profil */
+.profile-page {
+    max-width: 600px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}   
+.profile-page h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+.profile-page p {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 10px;
+}
+.profile-page a {
+    color: #4CAF50;
+    text-decoration: none;
+}
+.profile-page a:hover {
+    text-decoration: underline;
+}
+/* Style pour les pages de résultats */
+.results-page {
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}   
+.results-page h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+.results-page table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.results-page th, .results-page td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+.results-page th {
+    background-color: #f2f2f2;
+    color: #333;
+}
+.results-page tr:hover {
+    background-color: #f9f9f9;
+}
+/* Style pour les messages de confirmation de résultats */
+.results-confirmation {
+    background-color: #dff0d8;
+    color: #3c763d;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}   /* Style pour les messages d'erreur de résultats */
+.results-error {
+    background-color: #f2dede;
+    color: #a94442;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Style pour les pages de gestion des candidats */
+.candidate-management-page {
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}   
+.candidate-management-page h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}   
+.candidate-management-page table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.candidate-management-page th, .candidate-management-page td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+.candidate-management-page th {
+    background-color: #f2f2f2;
+    color: #333;
+}
+.candidate-management-page tr:hover {
+    background-color: #f9f9f9;
+}
+/* Style pour les boutons de gestion des candidats */
+.candidate-management-page .manage-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.candidate-management-page .manage-button:hover {
+    background-color: #45a049;
+}
+/* Style pour les messages de confirmation de gestion des candidats */
+.candidate-management-confirmation {
+    background-color: #dff0d8;
+    color: #3c763d;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Style pour les messages d'erreur de gestion des candidats */
+.candidate-management-error {
+    background-color: #f2dede;
+    color: #a94442;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}   
+/* Style pour les pages de gestion des utilisateurs */
+.user-management-page {
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}   
+.user-management-page h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.user-management-page table {
+    width: 100%;
+    border-collapse: collapse;
+}   
+.user-management-page th, .user-management-page td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+.user-management-page th {
+    background-color: #f2f2f2;
+    color: #333;
+}
+.user-management-page tr:hover {
+    background-color: #f9f9f9;
+}
+/* Style pour les boutons de gestion des utilisateurs */
+.user-management-page .manage-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}   
+.user-management-page .manage-button:hover {
+    background-color: #45a049;
+}
+/* Style pour les messages de confirmation de gestion des utilisateurs */
+.user-management-confirmation {
+    background-color: #dff0d8;
+    color: #3c763d;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}   
+/* Style pour les messages d'erreur de gestion des utilisateurs */
+.user-management-error {
+    background-color: #f2dede;
+    color: #a94442;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Style pour les pages de gestion des élections */
+.election-management-page {
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.election-management-page h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+.election-management-page table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.election-management-page th, .election-management-page td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+.election-management-page th {
+    background-color: #f2f2f2;
+    color: #333;
+}
+.election-management-page tr:hover {
+    background-color: #f9f9f9;
+}
+/* Style pour les boutons de gestion des élections */
+.election-management-page .manage-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}       
+.election-management-page .manage-button:hover {
+    background-color: #45a049;
+}           
+/* Style pour les messages de confirmation de gestion des élections */
+.election-management-confirmation { 
+    background-color: #dff0d8;
+    color: #3c763d;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Style pour les messages d'erreur de gestion des élections */
+.election-management-error {
+    background-color: #f2dede;
+    color: #a94442;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Style pour les pages de gestion des votes */
+.vote-management-page {
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.vote-management-page h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}   
+.vote-management-page table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.vote-management-page th, .vote-management-page td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+
+.vote-management-page th {
+    background-color: #f2f2f2;
+    color: #333;
+}
+.vote-management-page tr:hover {
+    background-color: #f9f9f9;
+}   
+/* Style pour les boutons de gestion des votes */
+.vote-management-page .manage-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.vote-management-page .manage-button:hover {
+    background-color: #45a049;
+}
+/* Style pour les messages de confirmation de gestion des votes */
+.vote-management-confirmation {
+    background-color: #dff0d8;
+    color: #3c763d;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Style pour les messages d'erreur de gestion des votes */
+.vote-management-error {
+    background-color: #f2dede;
+    color: #a94442;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Style pour les pages de gestion des résultats */
+.results-management-page {
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.results-management-page h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}   
+.results-management-page table {
+    width: 100%;
+    border-collapse: collapse;
+}   
+.results-management-page th, .results-management-page td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+
+.results-management-page th {
+    background-color: #f2f2f2;
+    color: #333;
+}   
+.results-management-page tr:hover {
+    background-color: #f9f9f9;
+}   
+/* Style pour les boutons de gestion des résultats */
+.results-management-page .manage-button {   
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}   
+.results-management-page .manage-button:hover {
+    background-color: #45a049;
+}   
+/* Style pour les messages de confirmation de gestion des résultats */
+.results-management-confirmation {
+    background-color: #dff0d8;
+    color: #3c763d;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Style pour les messages d'erreur de gestion des résultats */
+.results-management-error {
+
+    background-color: #f2dede;
+    color: #a94442;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Style pour les pages de gestion des utilisateurs */
+.user-management-page {
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.user-management-page h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+.user-management-page table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.user-management-page th, .user-management-page td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}   
+.user-management-page th {
+    background-color: #f2f2f2;
+    color: #333;
+}   
+.user-management-page tr:hover {
+    background-color: #f9f9f9;
+}   
+/* Style pour les boutons de gestion des utilisateurs */
+.user-management-page .manage-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.user-management-page .manage-button:hover {
+    background-color: #45a049;
+}
+/* Style pour les messages de confirmation de gestion des utilisateurs */
+.user-management-confirmation {
+    background-color: #dff0d8;
+    color: #3c763d;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}   
+/* Style pour les messages d'erreur de gestion des utilisateurs */
+.user-management-error {
+    background-color: #f2dede;
+    color: #a94442;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Style pour les pages de gestion des élections */
+.election-management-page { 
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.election-management-page h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+.election-management-page table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.election-management-page th, .election-management-page td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}   
+.election-management-page th {
+    background-color: #f2f2f2;
+    color: #333;
+}
+.election-management-page tr:hover {
+    background-color: #f9f9f9;
+}
+/* Style pour les boutons de gestion des élections */
+.election-management-page .manage-button {  
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.election-management-page .manage-button:hover {
+    background-color: #45a049;
+}
+/* Style pour les messages de confirmation de gestion des élections */
+.election-management-confirmation {
+    background-color: #dff0d8;
+    color: #3c763d;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Style pour les messages d'erreur de gestion des élections */
+.election-management-error {
+    background-color: #f2dede;
+    color: #a94442;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Style pour les pages de gestion des votes */
+.vote-management-page {
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.vote-management-page h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+.vote-management-page table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.vote-management-page th, .vote-management-page td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+.vote-management-page th {
+    background-color: #f2f2f2;
+    color: #333;
+}
+
+
+.vote-management-page tr:hover {
+    background-color: #f9f9f9;
+}
+/* Style pour les boutons de gestion des votes */
+.vote-management-page .manage-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}   
+.vote-management-page .manage-button:hover {
+    background-color: #45a049;
+}
+/* Style pour les messages de confirmation de gestion des votes */
+.vote-management-confirmation {
+    background-color: #dff0d8;
+    color: #3c763d;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Style pour les messages d'erreur de gestion des votes */
+.vote-management-error {
+    background-color: #f2dede;
+    color: #a94442;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Style pour les pages de gestion des résultats */ 
+.results-management-page {
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.results-management-page h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+.results-management-page table {
+    width: 100%;
+    border-collapse: collapse;
+}       
+.results-management-page th, .results-management-page td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+.results-management-page th {
+    background-color: #f2f2f2;
+    color: #333;
+}
+
+.results-management-page tr:hover {
+    background-color: #f9f9f9;
+}   
+/* Style pour les boutons de gestion des résultats */
+.results-management-page .manage-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.results-management-page .manage-button:hover {
+    background-color: #45a049;
+}
+/* Style pour les messages de confirmation de gestion des résultats */
+.results-management-confirmation {
+    background-color: #dff0d8;
+    color: #3c763d;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Style pour les messages d'erreur de gestion des résultats */
+.results-management-error {
+    background-color: #f2dede;
+    color: #a94442;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Style pour les pages de gestion des utilisateurs */
+.user-management-page {
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}   
+.user-management-page h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}   
+.user-management-page table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.user-management-page th, .user-management-page td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}   
+.user-management-page th {
+    background-color: #f2f2f2;
+    color: #333;
+}
+.user-management-page tr:hover {
+    background-color: #f9f9f9;
+}
+/* Style pour les boutons de gestion des utilisateurs */
+.user-management-page .manage-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.user-management-page .manage-button:hover {
+    background-color: #45a049;
+}   
+
+/* Style pour les messages de confirmation de gestion des utilisateurs */
+.user-management-confirmation {
+    background-color: #dff0d8;
+    color: #3c763d;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}   
+/* Style pour les messages d'erreur de gestion des utilisateurs */
+.user-management-error {
+    background-color: #f2dede;
+    color: #a94442;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Style pour les pages de gestion des élections */
+.election-management-page {
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.election-management-page h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.election-management-page table {
+    width: 100%;
+    border-collapse: collapse;
+}   
+.election-management-page th, .election-management-page td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}   
+.election-management-page th {
+    background-color: #f2f2f2;
+    color: #333;
+}
+.election-management-page tr:hover {
+    background-color: #f9f9f9;
+}   /* Style pour les boutons de gestion des élections */
+.election-management-page .manage-button {  
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}   
+.election-management-page .manage-button:hover {
+    background-color: #45a049;
+}
+/* Style pour les messages de confirmation de gestion des élections */
+.election-management-confirmation {
+    background-color: #dff0d8;
+    color: #3c763d;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}   
+/* Style pour les messages d'erreur de gestion des élections */
+.election-management-error {
+    background-color: #f2dede;
+    color: #a94442;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}   
+/* Style pour les pages de gestion des votes */
+.vote-management-page {
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.vote-management-page h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}   
+.vote-management-page table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.vote-management-page th, .vote-management-page td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+.vote-management-page th {
+    background-color: #f2f2f2;
+    color: #333;
+}   
+.vote-management-page tr:hover {
+    background-color: #f9f9f9;
+}
+/* Style pour les boutons de gestion des votes */
+.vote-management-page .manage-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.vote-management-page .manage-button:hover {
+    background-color: #45a049;
+}
+/* Style pour les messages de confirmation de gestion des votes */
+.vote-management-confirmation {
+    background-color: #dff0d8;
+    color: #3c763d;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Style pour les messages d'erreur de gestion des votes */
+.vote-management-error {
+    background-color: #f2dede;
+    color: #a94442;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}   /* Style pour les pages de gestion des résultats */
+.results-management-page {      
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.results-management-page h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+.results-management-page table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.results-management-page th, .results-management-page td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+.results-management-page th {
+    background-color: #f2f2f2;
+    color: #333;
+}
+.results-management-page tr:hover {
+    background-color: #f9f9f9;
+}
+/* Style pour les boutons de gestion des résultats */
+.results-management-page .manage-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}   
+.results-management-page .manage-button:hover {
+    background-color: #45a049;
+}
+/* Style pour les messages de confirmation de gestion des résultats */
+.results-management-confirmation {
+    background-color: #dff0d8;
+    color: #3c763d;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Style pour les messages d'erreur de gestion des résultats */
+.results-management-error {
+    background-color: #f2dede;
+    color: #a94442;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}   
+/* Style pour les pages de gestion des utilisateurs */
+.user-management-page {
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.user-management-page h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+.user-management-page table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.user-management-page th, .user-management-page td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+.user-management-page th {
+    background-color: #f2f2f2;
+    color: #333;
+}
+
+.user-management-page tr:hover {
+    background-color: #f9f9f9;
+}
+/* Style pour les boutons de gestion des utilisateurs */
+.user-management-page .manage-button {  
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}   
+.user-management-page .manage-button:hover {
+    background-color: #45a049;
+}
+/* Style pour les messages de confirmation de gestion des utilisateurs */
+.user-management-confirmation {
+    background-color: #dff0d8;
+    color: #3c763d;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Style pour les messages d'erreur de gestion des utilisateurs */
+.user-management-error {
+    background-color: #f2dede;
+    color: #a94442;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Style pour les pages de gestion des élections */
+.election-management-page {
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}   
+.election-management-page h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}   
+.election-management-page table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.election-management-page th, .election-management-page td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}   
+.election-management-page th {
+    background-color: #f2f2f2;
+    color: #333;
+}
+.election-management-page tr:hover {
+    background-color: #f9f9f9;
+}
+/* Style pour les boutons de gestion des élections */
+.election-management-page .manage-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.election-management-page .manage-button:hover {
+    background-color: #45a049;
+}   
+/* Style pour les messages de confirmation de gestion des élections */
+.election-management-confirmation {
+    background-color: #dff0d8;
+    color: #3c763d;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}   
+/* Style pour les messages d'erreur de gestion des élections */
+.election-management-error {
+    background-color: #f2dede;
+    color: #a94442;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}   
+/* Style pour les pages de gestion des votes */
+.vote-management-page {
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.vote-management-page h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+.vote-management-page table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.vote-management-page th, .vote-management-page td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}   
+.vote-management-page th {
+    background-color: #f2f2f2;
+    color: #333;
+}   
+.vote-management-page tr:hover {
+    background-color: #f9f9f9;
+}
+/* Style pour les boutons de gestion des votes */
+.vote-management-page .manage-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.vote-management-page .manage-button:hover {
+    background-color: #45a049;
+}
+/* Style pour les messages de confirmation de gestion des votes */
+.vote-management-confirmation {
+    background-color: #dff0d8;
+    color: #3c763d;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Style pour les messages d'erreur de gestion des votes */
+.vote-management-error {
+    background-color: #f2dede;
+    color: #a94442;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}/* Style pour les pages de gestion des résultats */
+.results-management-page {
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.results-management-page h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}   
+.results-management-page table {
+    width: 100%;
+    border-collapse: collapse;
+}   
+.results-management-page th, .results-management-page td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+.results-management-page th {
+    background-color: #f2f2f2;
+    color: #333;
+}
+.results-management-page tr:hover {
+    background-color: #f9f9f9;
+}
+/* Style pour les boutons de gestion des résultats */
+.results-management-page .manage-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}   
+.results-management-page .manage-button:hover {
+    background-color: #45a049;
+}   
+/* Style pour les messages de confirmation de gestion des résultats */
+.results-management-confirmation {
+    background-color: #dff0d8;
+    color: #3c763d;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Style pour les messages d'erreur de gestion des résultats */
+.results-management-error {
+    background-color: #f2dede;
+    color: #a94442;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}   
+/* Style pour les pages de gestion des utilisateurs */
+.user-management-page {
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.user-management-page h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}   
+.user-management-page table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.user-management-page th, .user-management-page td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}   
+.user-management-page th {
+    background-color: #f2f2f2;
+    color: #333;
+}
+
+.user-management-page tr:hover {
+    background-color: #f9f9f9;
+}
+/* Style pour les boutons de gestion des utilisateurs */
+.user-management-page .manage-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.user-management-page .manage-button:hover {
+    background-color: #45a049;
+}   
+/* Style pour les messages de confirmation de gestion des utilisateurs */
+.user-management-confirmation {
+    background-color: #dff0d8;
+    color: #3c763d;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Style pour les messages d'erreur de gestion des utilisateurs */
+.user-management-error {
+    background-color: #f2dede;
+    color: #a94442;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}/* Style pour les pages de gestion des élections */
+.election-management-page { 
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}   
+.election-management-page h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}   
+.election-management-page table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.election-management-page th, .election-management-page td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+.election-management-page th {
+    background-color: #f2f2f2;
+    color: #333;
+}
+.election-management-page tr:hover {
+    background-color: #f9f9f9;
+}
+/* Style pour les boutons de gestion des élections */
+.election-management-page .manage-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.election-management-page .manage-button:hover {
+    background-color: #45a049;
+}
+
+/* Style pour les messages de confirmation de gestion des élections */
+.election-management-confirmation {
+    background-color: #dff0d8;
+    color: #3c763d;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Style pour les messages d'erreur de gestion des élections */
+.election-management-error {
+    background-color: #f2dede;
+    color: #a94442;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}/* Style pour les pages de gestion des votes */
+.vote-management-page {
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.vote-management-page h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+.vote-management-page table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.vote-management-page th, .vote-management-page td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+.vote-management-page th {
+    background-color: #f2f2f2;
+    color: #333;
+}
+.vote-management-page tr:hover {
+    background-color: #f9f9f9;
+}
+/* Style pour les boutons de gestion des votes */
+
+.vote-management-page .manage-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}   
+.vote-management-page .manage-button:hover {
+    background-color: #45a049;
+}
+/* Style pour les messages de confirmation de gestion des votes */
+.vote-management-confirmation {
+    background-color: #dff0d8;
+    color: #3c763d;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}   
+/* Style pour les messages d'erreur de gestion des votes */
+.vote-management-error {
+    background-color: #f2dede;
+    color: #a94442;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}   
+/* Style pour les pages de gestion des résultats */
+.results-management-page {      
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}   
+.results-management-page h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+.results-management-page table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.results-management-page th, .results-management-page td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+.results-management-page th {
+    background-color: #f2f2f2;
+    color: #333;
+}
+.results-management-page tr:hover {
+    background-color: #f9f9f9;
+}
+/* Style pour les boutons de gestion des résultats */
+.results-management-page .manage-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}   
+.results-management-page .manage-button:hover {
+    background-color: #45a049;
+}
+
+/* Style pour les messages de confirmation de gestion des résultats */
+.results-management-confirmation {
+    background-color: #dff0d8;
+    color: #3c763d;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}   
+/* Style pour les messages d'erreur de gestion des résultats */
+.results-management-error {
+    background-color: #f2dede;
+    color: #a94442;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Style pour les pages de gestion des utilisateurs */
+.user-management-page {
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}   
+.user-management-page h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+.user-management-page table {
+    width: 100%;
+    border-collapse: collapse;
+}           
+.user-management-page th, .user-management-page td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+.user-management-page th {
+    background-color: #f2f2f2;
+    color: #333;
+}
+.user-management-page tr:hover {
+    background-color: #f9f9f9;
+}   
+/* Style pour les boutons de gestion des utilisateurs */
+.user-management-page .manage-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}   
+.user-management-page .manage-button:hover {
+    background-color: #45a049;
+}   
+/* Style pour les messages de confirmation de gestion des utilisateurs */
+.user-management-confirmation {
+    background-color: #dff0d8;
+    color: #3c763d;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Style pour les messages d'erreur de gestion des utilisateurs */
+.user-management-error {
+    background-color: #f2dede;
+    color: #a94442;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}/* Style pour les pages de gestion des élections */
+.election-management-page {
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.election-management-page h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+.election-management-page table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.election-management-page th, .election-management-page td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+.election-management-page th {
+    background-color: #f2f2f2;
+    color: #333;
+}   
+.election-management-page tr:hover {
+    background-color: #f9f9f9;
+}
+/* Style pour les boutons de gestion des élections */
+.election-management-page .manage-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.election-management-page .manage-button:hover {
+    background-color: #45a049;
+}
+/* Style pour les messages de confirmation de gestion des élections */
+.election-management-confirmation {
+    background-color: #dff0d8;
+    color: #3c763d;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Style pour les messages d'erreur de gestion des élections */
+.election-management-error {
+    background-color: #f2dede;
+    color: #a94442;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Style pour les pages de gestion des votes */
+.vote-management-page {
+
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}   
+.vote-management-page h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+.vote-management-page table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.vote-management-page th, .vote-management-page td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}   
+.vote-management-page th {
+    background-color: #f2f2f2;
+    color: #333;
+}
+.vote-management-page tr:hover {
+    background-color: #f9f9f9;
+}
+/* Style pour les boutons de gestion des votes */
+.vote-management-page .manage-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}   
+.vote-management-page .manage-button:hover {
+    background-color: #45a049;
+}
+/* Style pour les messages de confirmation de gestion des votes */
+.vote-management-confirmation {
+    background-color: #dff0d8;
+    color: #3c763d;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}   /* Style pour les messages d'erreur de gestion des votes */ 
+.vote-management-error {
+    background-color: #f2dede;
+    color: #a94442;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}   /* Style pour les pages de gestion des résultats */ 
+.results-management-page {
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.results-management-page h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+.results-management-page table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.results-management-page th, .results-management-page td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+.results-management-page th {
+    background-color: #f2f2f2;
+    color: #333;
+}
+.results-management-page tr:hover {
+    background-color: #f9f9f9;
+}
+/* Style pour les boutons de gestion des résultats */
+.results-management-page .manage-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.results-management-page .manage-button:hover {
+    background-color: #45a049;
+}   
+/* Style pour les messages de confirmation de gestion des résultats */
+.results-management-confirmation {
+    background-color: #dff0d8;
+    color: #3c763d;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Style pour les messages d'erreur de gestion des résultats */
+.results-management-error {
+    background-color: #f2dede;
+    color: #a94442;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}   /* Style pour les pages de gestion des utilisateurs */      
+.user-management-page {
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.user-management-page h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+.user-management-page table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.user-management-page th, .user-management-page td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+.user-management-page th {
+    background-color: #f2f2f2;
+    color: #333;
+}
+.user-management-page tr:hover {
+    background-color: #f9f9f9;
+}
+/* Style pour les boutons de gestion des utilisateurs */
+.user-management-page .manage-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}   
+
+.user-management-page .manage-button:hover {
+    background-color: #45a049;
+}   /* Style pour les messages de confirmation de gestion des utilisateurs */
+.user-management-confirmation {
+    background-color: #dff0d8;
+    color: #3c763d;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Style pour les messages d'erreur de gestion des utilisateurs */
+.user-management-error {
+    background-color: #f2dede;
+    color: #a94442;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+    
